@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://u2wogxonnahs"]
+
+[ext_resource type="Script" uid="uid://dp5fn3xf8hx8d" path="res://bsp/bsp_generator.gd" id="1_j0rsb"]
+
+[node name="BSPGenerator" type="Node"]
+script = ExtResource("1_j0rsb")
